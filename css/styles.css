@@ -37,7 +37,7 @@ h2 {
 
 hr {
     color: #303030;
-    margin: 1px;
+    margin: 0px;
 }
 
 .page-header {
@@ -67,6 +67,7 @@ hr {
     text-decoration: none;
     font-size: 1.4rem;
     font-family: "EB Garamond", Georgia, serif;
+    margin-right: 20px;
 }
 
 .nav-link-wrapper a:hover {
@@ -167,4 +168,14 @@ pre code {
     min-width: 100px;
     padding: 15px;
     margin: 0;
+}
+
+
+
+.wide {
+  width: 100%;
+}
+
+li {
+    margin-bottom: 10px;
 }
